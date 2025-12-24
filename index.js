@@ -46,7 +46,7 @@ require('http').createServer((req, res) => res.end(`
  |-----------------------------------------|
  |• Server: https://discord.gg/gU7XAxTpX5  |
  |-----------------------------------------|
- |• Github: https://github.com/diwasatreya |
+ |• Github: https://github.com/rockstarhub28 |
  |-----------------------------------------|
  |• License: Apache License 2.0            |
  |-----------------------------------------|
